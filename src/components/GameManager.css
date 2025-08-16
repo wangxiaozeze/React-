@@ -1,0 +1,176 @@
+.game-manager {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.game-title-section {
+  text-align: center;
+  padding: 40px;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  backdrop-filter: blur(10px);
+  max-width: 600px;
+  width: 90%;
+}
+
+.main-title {
+  font-size: 3.5em;
+  background: linear-gradient(45deg, #ffd700, #ffed4a);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  margin-bottom: 10px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.game-subtitle {
+  font-size: 1.3em;
+  color: #e0e0e0;
+  margin-bottom: 40px;
+  font-weight: 300;
+}
+
+.start-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.current-difficulty {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 15px;
+  padding: 20px;
+  border: 2px solid rgba(255, 215, 0, 0.3);
+}
+
+.current-difficulty h3 {
+  color: #ffd700;
+  margin-bottom: 10px;
+  font-size: 1.3em;
+}
+
+.current-difficulty p {
+  color: #e0e0e0;
+  margin: 0;
+  line-height: 1.5;
+}
+
+.menu-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.start-button {
+  background: linear-gradient(45deg, #4CAF50, #45a049);
+  border: none;
+  padding: 15px 40px;
+  border-radius: 30px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 6px 20px rgba(76, 175, 80, 0.3);
+}
+
+.start-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(76, 175, 80, 0.4);
+  background: linear-gradient(45deg, #45a049, #4CAF50);
+}
+
+.difficulty-button {
+  background: linear-gradient(45deg, #667eea, #764ba2);
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.difficulty-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+  .game-title-section {
+    padding: 30px 20px;
+    margin: 20px;
+  }
+  
+  .main-title {
+    font-size: 2.5em;
+  }
+  
+  .game-subtitle {
+    font-size: 1.1em;
+    margin-bottom: 30px;
+  }
+  
+  .current-difficulty {
+    padding: 15px;
+  }
+  
+  .current-difficulty h3 {
+    font-size: 1.2em;
+  }
+  
+  .start-button {
+    padding: 12px 30px;
+    font-size: 18px;
+  }
+  
+  .difficulty-button {
+    padding: 10px 25px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main-title {
+    font-size: 2em;
+  }
+  
+  .game-subtitle {
+    font-size: 1em;
+  }
+  
+  .start-button {
+    padding: 10px 25px;
+    font-size: 16px;
+  }
+}
+
+/* 动画效果 */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.game-title-section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.start-menu {
+  animation: fadeInUp 0.8s ease-out;
+}
